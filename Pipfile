@@ -10,8 +10,12 @@ tiktoken = "*"
 transformers = "*"
 torch = "*"
 sentence-transformers = "*"
+langchain = "*"
+pypdf = "*"
+langchain-text-splitters = "*"
+langchain-huggingface = "*"
 
 [dev-packages]
 
 [requires]
-python_version = "3.15"
+python_version = "3.12"
