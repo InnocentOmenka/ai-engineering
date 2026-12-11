@@ -14,6 +14,10 @@ langchain = "*"
 pypdf = "*"
 langchain-text-splitters = "*"
 langchain-huggingface = "*"
+langchain-groq = "*"
+langchain-core = "*"
+langchain-agent = "*"
+langchain-tavily = "*"
 
 [dev-packages]
 
